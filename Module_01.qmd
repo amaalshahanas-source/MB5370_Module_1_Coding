@@ -1,0 +1,38 @@
+---
+title: "Programming Fundamentals for Marine Science"
+author: "Amal Shahanas"
+format: html
+---
+
+## Introduction
+
+This module introduced fundamental R programming skills,
+data structures and data visualisation using ggplot2.
+
+## Workshop 1 – Programming Foundations
+
+I practised creating variables, vectors and data frames,
+and applying basic mathematical functions in R.
+
+## Workshop 2 – Data Visualisation
+
+### Temperature and Depth
+
+The simulated dataset demonstrates how temperature
+decreases with increasing depth.
+
+![](output/temperature_depth.png)
+
+### Species Comparison
+
+A boxplot was created using the built-in iris dataset
+to compare sepal lengths across three plant species.
+
+![](output/species_boxplot.png)
+
+## Reflection
+
+This module helped me develop basic programming and
+data visualisation skills that can be applied to
+marine science research. I also practised organising
+an R project for reproducible research.
